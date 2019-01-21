@@ -1,4 +1,4 @@
-# Peanut-Butter Ganache cake:
+# Peanut-Butter Ganache cake
 Ingredients
 * Box cake (and usually veggie oil/a few eggs ... read the box)
 * 7oz dark chocolate (I used 72% cocoa, wouldn't recommend chips ... get something without the 'starchy' coating)
@@ -37,3 +37,19 @@ Directions:
 * Once they cool a bit, tap off the excess and enjoy
 
 Blueberry filling is a tasty substitute, tried nutmeg in place of cinnamon (about half the amount), strawberry filling and chocolate drizzle wasn't as great, can't recommend that one.
+
+# Impossible pumpkin pie (no crust)
+Ingredients:
+* 16oz can pumpkin
+* 12 oz can evaporated milk (shake it!)
+* 2 tbsp melted butter
+* 2 eggs
+* 3/4c sugar
+* 1/2c bisquick
+* 1tbsp+ pumpkin pie spice (to taste)
+* 2 tsp vanilla
+
+Directions:
+* Will it blend? (spoiler: yes)
+* Pour directly into a greased pie plate
+* 350F 55+ minutes (Until knife comes out clean)
