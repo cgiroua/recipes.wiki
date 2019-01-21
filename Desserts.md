@@ -1,13 +1,13 @@
 # Peanut-Butter Ganache cake
 Ingredients
-* Box chocolate cake (and usually veggie oil/a few eggs ... read the box)
+* Box chocolate cake (and usually veggie oil/a few eggs ... follow the box)
 * 7oz dark chocolate (I used 72% cocoa, wouldn't recommend chips ... get something without the 'starchy' coating)
 * 14oz heavy cream
 * 1.5c peanut butter
 * 1c honey
 
 Cake:
-* Cook the chocolate cake, read the box
+* Cook the chocolate cake, follow the box (I usually cook in two round 9" pans)
 
 Ganache (1-2 on chocolate/cream ratio):
 * Microwave the cream, maybe 2 minutes, depends (watch that it doesn't boil over)
@@ -27,13 +27,13 @@ Ingredients:
 * Butter
 
 Directions:
-* Dice up most of the apple pie filling on a cutting board
+* Dice up most of the apple pie filling
 * With a cookie cutter of choice, go to town
 * Wet edges with water (not soaking, but 'shiny')
-* Using a tsp, fill the center of the pie cutouts (guesstimate, you want them as full but still able to close)
+* Using a tsp, fill the center of the pie cutouts (guesstimate, you want them as full as possible but still able to close)
 * Cover with the other half, use a fork to seal the edges
 * 350F for 25m on a cookie sheet (or 2)
-* Once they come out, brush with melted butter and sprinkle heavily with cinnamon/sugar (Do a couple at a time)
+* Once they come out, brush with melted butter and sprinkle with cinnamon/sugar until the butter doesn't show through (Do a couple at a time)
 * Once they cool a bit, tap off the excess and enjoy
 
 Blueberry filling is a tasty substitute, tried nutmeg in place of cinnamon (about half the amount), strawberry filling and chocolate drizzle wasn't as great, can't recommend that one.
