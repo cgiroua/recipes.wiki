@@ -53,3 +53,22 @@ Directions:
 * Will it blend? (spoiler: yes)
 * Pour directly into a greased pie plate
 * 350F 55+ minutes (Until knife comes out clean)
+
+# Peanut Butter Fudge
+Ingredients:
+* 1/2c butter
+* 2c brown sugar
+* 1/2c milk
+* 1c peanut butter
+* 1tsp vanilla
+* 3 cups confectioners sugar (12oz)
+
+Directions:
+* Grease 8x8 or 9x9 pan
+* Melt butter in saucepan, medium heat, then stir in brown sugar and milk
+* Bring to a vigorous boil, then boil for **2+ more minutes** stirring frequently
+* Remove from heat, stir in peanut butter and vanilla
+* In a larger mixing bowl, add the conf. sugar and pour hot mixture over the top, beat until smooth
+* Pour into your greased dish, chill until firm, cut into cubes
+
+That **2+ more minutes** is your experimental window, longer gives you harder more crumbly fudge, shorter gives a softer and more 'gooey' fudge.
