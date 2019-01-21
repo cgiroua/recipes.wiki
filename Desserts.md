@@ -1,0 +1,20 @@
+# Peanut-Butter Ganache cake:
+Ingredients
+* Box cake (and usually veggie oil/a few eggs ... read the box)
+* 7oz dark chocolate (I used 72% cocoa, wouldn't recommend chips ... get something without the 'starchy' coating)
+* 14oz heavy cream
+* 1.5c peanut butter
+* 1c honey
+
+Cake:
+* Cook the cake, read the box
+
+Ganache (1-2 on chocolate/cream ratio):
+* Microwave the cream, maybe 2 minutes, depends (watch that it doesn't boil over)
+* Break up the chocolate into a kitchen-aid/mixing bowl, add the hot cream
+* Wait a few minutes, then mix it in the kitchen-aid/with a whisk
+* Add in all the other ingredients, mix some more
+* Pour into a microwave safe container/cover and chill for a few hours
+* Microwave the ganache in 15s intervals, until pudding consistency (shouldn't take a lot)
+
+You may want more/less depending on how much cake surface area, how thick you want it, how big your chocolate source is, how much you want leftover to use as a dunking sauce for all sorts of tasty combos. The above makes a decent bit more than is required to slather it on two 9" round cakes. 
