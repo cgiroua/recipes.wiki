@@ -18,3 +18,22 @@ Ganache (1-2 on chocolate/cream ratio):
 * Microwave the ganache in 15s intervals, until pudding consistency (shouldn't take a lot)
 
 You may want more/less depending on how much cake surface area, how thick you want it, how big your chocolate source is, how much you want leftover to use as a dunking sauce for all sorts of tasty combos. The above makes a decent bit more than is required to slather it on two 9" round cakes. 
+
+# Apple pie cookies
+Ingredients:
+* Pie crust
+* Apple pie filling
+* Cinnamon/Sugar
+* Butter
+
+Directions:
+* Dice up most of the apple pie filling on a cutting board
+* With a cookie cutter of choice, go to town
+* Wet edges with water (not soaking, but 'shiny')
+* Using a tsp, fill the center of the pie cutouts (guesstimate, you want them as full but still able to close)
+* Cover with the other half, use a fork to seal the edges
+* 350F for 25m on a cookie sheet (or 2)
+* Once they come out, brush with melted butter and sprinkle heavily with cinnamon/sugar (Do a couple at a time)
+* Once they cool a bit, tap off the excess and enjoy
+
+Blueberry filling is a tasty substitute, tried nutmeg in place of cinnamon (about half the amount), strawberry filling and chocolate drizzle wasn't as great, can't recommend that one.
