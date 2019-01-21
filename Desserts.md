@@ -1,13 +1,13 @@
 # Peanut-Butter Ganache cake
 Ingredients
-* Box cake (and usually veggie oil/a few eggs ... read the box)
+* Box chocolate cake (and usually veggie oil/a few eggs ... read the box)
 * 7oz dark chocolate (I used 72% cocoa, wouldn't recommend chips ... get something without the 'starchy' coating)
 * 14oz heavy cream
 * 1.5c peanut butter
 * 1c honey
 
 Cake:
-* Cook the cake, read the box
+* Cook the chocolate cake, read the box
 
 Ganache (1-2 on chocolate/cream ratio):
 * Microwave the cream, maybe 2 minutes, depends (watch that it doesn't boil over)
