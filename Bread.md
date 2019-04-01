@@ -32,3 +32,19 @@ Directions:
 * Cut into 8 pieces, form rolls by pressing at first, then pull up like a money-bag
 * Place onto a parchment paper lined cookie sheet and cover with a towel for 35 minutes
 * Bake at 450F for 20-25 minutes (Might want to flip them over at ~15m to prevent the bottom charring)
+
+# Banana bread
+Ingredients:
+* 1/2c unsalted butter (room temp)
+* 3/4c brown sugar
+* 2 large eggs
+* 3 large/4 medium overripe banana's
+* 1/4tsp salt
+* 1 tsp baking soda
+* 2c AP flour
+
+Directions:
+* Cream together butter/sugar
+* Mash banana's and mix in along with eggs
+* Fold in flour, basking soda, and salt (don't over-mix)
+* Pour into greased loaf pan, bake at 350F for 60-65 minutes until a knife comes out clean
