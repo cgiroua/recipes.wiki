@@ -17,3 +17,18 @@ Directions:
 * Bake at 375F, start checking around 30m, loaves are done with ~175F internal (Find that cool doughy center)
 * Pop out onto a cooling rack and immediately brush with melted butter (or use the butter stick like a marker)
 * Let cool for at least two hours, put in plastic bags afterwards (they are oversized loaves, may have to cut in half)
+
+# Crusty no knead rolls (8)
+Ingredients:
+* 1 tsp salt
+* 1/2tsp yeast
+* 10 oz flour
+* 10 oz hot water (120-130F, cold for overnight)
+
+Directions:
+* Mix the dry ingredients in a bowl, then add in the water (will be sticky)
+* Cover with plastic wrap, on a counter at room temp wait 3 hours
+* Scrape out to a well floured board, sprinkle on more flour and fold about 12 times into a round (add flour as it sticks)
+* Cut into 8 pieces, form rolls by pressing at first, then pull up like a money-bag
+* Place onto a parchment paper lined cookie sheet and cover with a towel for 35 minutes
+* Bake at 450F for 20-25 minutes (Might want to flip them over at ~15m to prevent the bottom charring)
