@@ -1,5 +1,6 @@
 # Buttermilk pancakes
 Makes 4 ~10" flapjacks
+
 #### Ingredients
 * 1 1/4c buttermilk (2 1/2 tbsp lemon juice, then add milk to total, stir)
 * 5oz AP flour
