@@ -1,5 +1,5 @@
 # Buttermilk pancakes
-Makes 4 ~10" flapjacks
+Makes 4 ~8" flapjacks
 
 #### Ingredients
 * 1c buttermilk (2 tbsp lemon juice, then add milk to total, stir)
@@ -14,4 +14,5 @@ Makes 4 ~10" flapjacks
 #### Directions
 * Make buttermilk, let sit for 10m
 * Combine dry ingredients
-* Whisk in wet ingredients, don't over-mix, let sit for 10m
+* Whisk in wet ingredients, don't over-mix, add fruit if you want, let sit for 10m
+* Cook 'em
